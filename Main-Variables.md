@@ -84,7 +84,7 @@ cisc_l2_000270: true
 <br>
 
 -------
-### Cat 1 <br/>
+#### Cat 1 <br/>
 #### CISC-L2-000020<br/>CISC-L2-000080<br>
 #### Settings below set the RADIUS SERVER indivigual names, ip, and key. 
 `iosstig_radius_server_one_name: "RADIUS_1"`<br>
